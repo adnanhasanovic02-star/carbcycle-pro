@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+data.db
+data.db-shm
+data.db-wal
+*.log
